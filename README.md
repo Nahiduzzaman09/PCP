@@ -260,7 +260,7 @@ For questions regarding the paper or implementation, please contact:
 **Md Nahiduzzaman**  
 School of Computing Technologies  
 RMIT University, Melbourne, Australia  
-Email: s4045807@student.rmit.edu.au
+Email: nahiduzzaman@ece.ruet.ac.bd
 
 ## Acknowledgements
 
